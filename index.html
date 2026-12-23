@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B"H | Givaot 825 Or HaOrot (R.A.) — גבעות 825 אור האורות (ע"ר)</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Fonts: Inter + Frank Ruhl Libre / Heebo for authentic Hebrew & warm editorial feel -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Heebo', 'sans-serif'],
+            hebrew: ['"Frank Ruhl Libre"', 'Heebo', 'serif'],
+          },
+          colors: {
+            parchment: '#FAF6EE',
+            parchmentDark: '#F2EBD9',
+            olive: '#3A4A1E',
+            oliveLight: '#5C6F32',
+            earth: '#4A2E1B',
+            gold: '#D9A74A',
+            goldBright: '#EAB308',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: #FAF6EE;
+      color: #2B1F16;
+      overflow-x: hidden;
+    }
+    .sun-glow {
+      background: radial-gradient(circle at 50% 0%, rgba(234, 179, 8, 0.22) 0%, rgba(217, 167, 74, 0.08) 45%, transparent 75%);
+    }
+    .card-lift {
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .card-lift:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 30px -10px rgba(74, 46, 27, 0.16);
+      border-color: #D9A74A;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amber-200 selection:text-amber-950">
+
+  <!-- Top B"H Bar -->
+  <div class="w-full bg-earth text-amber-50 text-xs sm:text-sm py-2 px-4">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <span class="font-semibold tracking-wider">B"H</span>
+      <span class="text-amber-200/95">Registered Amuta No. <strong>580848455</strong> | גבעות 825 אור האורות (ע"ר)</span>
+      <div class="flex items-center gap-2">
+        <button type="button" id="lang-en" onclick="setLanguage('en')" class="px-2.5 py-0.5 rounded-full bg-amber-400 text-earth font-semibold text-xs">EN</button>
+        <button type="button" id="lang-he" onclick="setLanguage('he')" class="px-2.5 py-0.5 rounded-full bg-amber-900/60 text-amber-100 hover:bg-amber-800 font-semibold text-xs">עברית</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-parchment/95 backdrop-blur border-b border-amber-900/15">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 min-w-0">
+        <!-- Faithful SVG Emblem Mini -->
+        <div class="w-11 h-11 rounded-full bg-parchmentDark border border-amber-900/20 p-1 flex items-center justify-center shrink-0">
+          <svg viewBox="0 0 120 120" class="w-full h-full" aria-hidden="true">
+            <circle cx="60" cy="68" r="34" fill="#3A4A1E" />
+            <path d="M28 68 Q60 32 92 68 L92 94 L28 94 Z" fill="#4B5D28" />
+            <text x="60" y="72" text-anchor="middle" fill="#E3B34E" font-size="22" font-weight="800" font-family="Inter, sans-serif">825</text>
+            <path d="M44 33 A16 16 0 0 1 76 33 Z" fill="#E3B34E" />
+          </svg>
+        </div>
+        <div class="truncate">
+          <div class="font-bold text-earth text-sm sm:text-base leading-tight truncate">Givaot 825 Or HaOrot (R.A.)</div>
+          <div class="font-hebrew text-olive text-xs sm:text-sm leading-tight truncate" dir="rtl">גבעות 825 אור האורות (ע"ר)</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-earth/90">
+        <a href="#mission" class="hover:text-olive transition" data-i18n="navMission">Our Mission</a>
+        <a href="#support" class="hover:text-olive transition" data-i18n="navSupport">Ways to Support</a>
+        <a href="#contact" class="hover:text-olive transition" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <a href="#support" class="shrink-0 px-4 py-2 rounded-full bg-olive hover:bg-oliveLight text-amber-50 font-semibold text-xs sm:text-sm shadow-sm transition">
+        <span data-i18n="donateCta">Support Now</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="sun-glow relative pt-10 pb-14 sm:pt-14 sm:pb-20 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-100/90 border border-amber-500/30 text-earth text-xs sm:text-sm font-medium mb-6 shadow-sm">
+        <span>🌿</span>
+        <span data-i18n="heroBadge">Joy, Security &amp; Roots for Jewish Agriculture &amp; Communities Across Israel</span>
+      </div>
+
+      <!-- 100% Identical Faithful Logo Container -->
+      <div class="mx-auto max-w-md bg-[#F6F1E6] rounded-3xl p-4 sm:p-6 shadow-xl border border-amber-900/15 mb-7">
+        <svg id="givaot-logo" viewBox="0 0 800 840" class="w-full h-auto rounded-2xl" role="img" aria-label="Givaot 825 Or HaOrot Logo - גבעות 825 אור האורות">
+          <defs>
+            <clipPath id="hillCircleClip">
+              <path d="M 224 445 A 188 188 0 0 0 576 445 L 576 340 L 224 340 Z" />
+            </clipPath>
+          </defs>
+
+          <!-- Background Parchment -->
+          <rect x="0" y="0" width="800" height="840" fill="#F5F0E4" />
+
+          <!-- Sun Rays -->
+          <g stroke="#DFAD46" stroke-linecap="round" fill="none">
+            <line x1="400" y1="205" x2="400" y2="62" stroke-width="11" />
+            <line x1="376" y1="208" x2="357" y2="105" stroke-width="7.5" />
+            <line x1="424" y1="208" x2="443" y2="105" stroke-width="7.5" />
+            <line x1="354" y1="214" x2="314" y2="112" stroke-width="8.5" />
+            <line x1="446" y1="214" x2="486" y2="112" stroke-width="8.5" />
+            <line x1="334" y1="222" x2="278" y2="144" stroke-width="6.5" />
+            <line x1="466" y1="222" x2="522" y2="144" stroke-width="6.5" />
+            <line x1="316" y1="232" x2="253" y2="156" stroke-width="7.5" />
+            <line x1="484" y1="232" x2="547" y2="156" stroke-width="7.5" />
+            <line x1="302" y1="244" x2="255" y2="200" stroke-width="5.5" />
+            <line x1="498" y1="244" x2="545" y2="200" stroke-width="5.5" />
+          </g>
+
+          <!-- Rising Sun Half-Circle -->
+          <path d="M 322 252 A 78 78 0 0 1 478 252 Z" fill="#DFAD46" />
+
+          <!-- Torah Scroll Banner Behind Hill -->
+          <path d="M 248 255 L 552 255 L 552 445 L 248 445 Z" fill="#EFE7D2" stroke="#4A2E1B" stroke-width="7" />
+          <path d="M 248 255 L 552 255 L 552 273 L 248 273 Z" fill="#E3D7BC" />
+
+          <!-- Olive Branch (Left) -->
+          <g fill="#38481C" stroke="#38481C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M 232 548 Q 168 455 124 316" fill="none" stroke-width="8" />
+            <!-- Leaves -->
+            <path d="M 192 490 Q 150 486 128 504 Q 162 518 192 490 Z" />
+            <path d="M 176 458 Q 134 432 108 438 Q 138 468 176 458 Z" />
+            <path d="M 164 422 Q 145 376 155 352 Q 182 384 164 422 Z" />
+            <path d="M 152 392 Q 112 365 92 368 Q 118 398 152 392 Z" />
+            <path d="M 140 356 Q 118 310 128 286 Q 156 318 140 356 Z" />
+            <path d="M 178 446 Q 214 414 226 388 Q 194 404 178 446 Z" />
+            <path d="M 158 386 Q 192 354 205 325 Q 174 342 158 386 Z" />
+            <!-- Olives -->
+            <ellipse cx="143" cy="466" rx="22" ry="30" transform="rotate(-18 143 466)" />
+            <ellipse cx="198" cy="436" rx="20" ry="27" transform="rotate(22 198 436)" />
+          </g>
+
+          <!-- Wheat Stalks (Right) -->
+          <g fill="#DFAD46" stroke="#38481C" stroke-width="2" stroke-linejoin="round">
+            <!-- Stems -->
+            <path d="M 552 556 Q 608 475 656 335" fill="none" stroke="#38481C" stroke-width="7" stroke-linecap="round" />
+            <path d="M 582 512 Q 646 474 705 398" fill="none" stroke="#38481C" stroke-width="6.5" stroke-linecap="round" />
+            <!-- Bottom green blades -->
+            <path d="M 538 566 Q 576 520 584 480 Q 554 516 538 566 Z" fill="#38481C" stroke="none" />
+            <path d="M 564 558 Q 618 532 648 504 Q 608 518 564 558 Z" fill="#38481C" stroke="none" />
+            <!-- Main Wheat Kernels -->
+            <g transform="translate(655,338) rotate(18)">
+              <ellipse cx="-12" cy="82" rx="11" ry="20" />
+              <ellipse cx="12" cy="82" rx="11" ry="20" />
+              <ellipse cx="-12" cy="54" rx="11" ry="20" />
+              <ellipse cx="12" cy="54" rx="11" ry="20" />
+              <ellipse cx="-11" cy="26" rx="10" ry="19" />
+              <ellipse cx="11" cy="26" rx="10" ry="19" />
+              <ellipse cx="-9" cy="0" rx="9" ry="17" />
+              <ellipse cx="9" cy="0" rx="9" ry="17" />
+              <ellipse cx="0" cy="-22" rx="9" ry="19" />
+            </g>
+            <!-- Secondary Wheat Kernels -->
+            <g transform="translate(705,398) rotate(36)">
+              <ellipse cx="-10" cy="64" rx="9.5" ry="17" />
+              <ellipse cx="10" cy="64" rx="9.5" ry="17" />
+              <ellipse cx="-9" cy="38" rx="9.5" ry="17" />
+              <ellipse cx="9" cy="38" rx="9.5" ry="17" />
+              <ellipse cx="-8" cy="14" rx="8.5" ry="15" />
+              <ellipse cx="8" cy="14" rx="8.5" ry="15" />
+              <ellipse cx="0" cy="-8" rx="8" ry="16" />
+            </g>
+          </g>
+
+          <!-- Circular Hill & Terraced Fields -->
+          <g clip-path="url(#hillCircleClip)">
+            <circle cx="400" cy="445" r="188" fill="#3A4A1E" />
+            <!-- Hill peak -->
+            <path d="M 210 470 Q 320 330 405 292 Q 495 332 600 475 L 600 650 L 210 650 Z" fill="#4B5D28" />
+            <path d="M 340 338 Q 405 292 465 342 Q 418 364 340 338 Z" fill="#6E7D3B" />
+            <!-- Terraced agricultural stripes -->
+            <path d="M 215 535 Q 350 455 595 510 L 595 545 Q 350 495 215 575 Z" fill="#6E7D3B" />
+            <path d="M 220 585 Q 380 510 595 565 L 595 605 Q 380 555 220 630 Z" fill="#2F3D17" />
+            <path d="M 260 640 Q 410 565 565 620 L 565 660 L 260 660 Z" fill="#6E7D3B" />
+            <!-- 825 Number -->
+            <text x="400" y="432" text-anchor="middle" fill="#DFAD46" font-size="96" font-weight="800" letter-spacing="2" font-family="Inter, sans-serif">825</text>
+          </g>
+
+          <!-- Left Scroll Roller -->
+          <g fill="#4A2E1B" stroke="#2B1A0E" stroke-width="4">
+            <rect x="206" y="196" width="54" height="288" rx="14" fill="#EFE7D2" />
+            <rect x="196" y="218" width="74" height="28" rx="12" fill="#4A2E1B" />
+            <rect x="196" y="440" width="74" height="28" rx="12" fill="#4A2E1B" />
+            <rect x="223" y="152" width="20" height="68" rx="8" fill="#4A2E1B" />
+            <rect x="223" y="466" width="20" height="44" rx="8" fill="#4A2E1B" />
+          </g>
+
+          <!-- Right Scroll Roller -->
+          <g fill="#4A2E1B" stroke="#2B1A0E" stroke-width="4">
+            <rect x="540" y="196" width="54" height="288" rx="14" fill="#EFE7D2" />
+            <rect x="530" y="218" width="74" height="28" rx="12" fill="#4A2E1B" />
+            <rect x="530" y="440" width="74" height="28" rx="12" fill="#4A2E1B" />
+            <rect x="557" y="152" width="20" height="68" rx="8" fill="#4A2E1B" />
+            <rect x="557" y="466" width="20" height="44" rx="8" fill="#4A2E1B" />
+          </g>
+
+          <!-- Hebrew Nikud "גִּבְעוֹת" -->
+          <text x="642" y="592" text-anchor="middle" fill="#4A2E1B" font-size="38" font-weight="700" font-family="'Frank Ruhl Libre', serif" direction="rtl">גִּבְעוֹת</text>
+
+          <!-- English Title -->
+          <text x="400" y="646" text-anchor="middle" fill="#4A2E1B" font-size="47" font-weight="700" letter-spacing="1.5" font-family="'Frank Ruhl Libre', serif">GIVAOT OR HA'OROT</text>
+
+          <!-- Hebrew Title -->
+          <text x="400" y="756" text-anchor="middle" fill="#4A2E1B" font-size="112" font-weight="800" font-family="'Frank Ruhl Libre', serif" direction="rtl">אור האורות</text>
+
+          <!-- Bottom Divider Line -->
+          <line x1="201" y1="794" x2="599" y2="794" stroke="#4A2E1B" stroke-width="10" stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl font-extrabold text-earth tracking-tight mb-3" data-i18n="heroTitle">
+        Givaot 825 Or HaOrot (R.A.)
+      </h1>
+      <p class="font-hebrew text-2xl sm:text-3xl font-bold text-olive mb-4" dir="rtl">
+        גבעות 825 אור האורות (ע"ר)
+      </p>
+      <p class="max-w-3xl mx-auto text-base sm:text-lg text-earth/85 leading-relaxed mb-7" data-i18n="heroSubtitle">
+        Standing with joy, strength, and practical care for Jewish farmers, agricultural homesteads, and families in the Shomron and across Israel—helping protect security, restore damaged homes, and keep the light of the land shining bright.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+        <a href="#support" class="px-6 py-3.5 rounded-full bg-olive hover:bg-oliveLight text-amber-50 font-bold text-sm sm:text-base shadow-md transition">
+          🌱 <span data-i18n="heroBtnSupport">Ways to Support</span>
+        </a>
+        <a href="#mission" class="px-6 py-3.5 rounded-full bg-white hover:bg-amber-50 text-earth border border-amber-900/20 font-semibold text-sm sm:text-base transition">
+          <span data-i18n="heroBtnMission">Read Our Mission</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Supporting Our Work -->
+  <section id="mission" class="py-14 sm:py-20 px-4 sm:px-6 bg-white/75 border-y border-amber-900/10">
+    <div class="max-w-5xl mx-auto space-y-10">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-earth mb-2" data-i18n="missionHeading">Our Mission (As Registered)</h2>
+        <p class="text-earth/75 text-sm sm:text-base" data-i18n="missionSub">
+          Registered Amuta No. 580848455 — Givaot 825 Or HaOrot (R.A.) | גבעות 825 אור האורות (ע"ר)
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-parchment rounded-2xl p-6 sm:p-7 border border-amber-900/15 shadow-sm card-lift">
+          <div class="w-11 h-11 rounded-xl bg-olive/15 text-olive flex items-center justify-center text-xl mb-4">🌾</div>
+          <h3 class="text-lg font-bold text-earth mb-2" data-i18n="mission1Title">Farmers, Homesteads &amp; Families</h3>
+          <p class="text-earth/85 leading-relaxed" data-i18n="mission1Body">
+            Supporting farmers, agricultural homesteads, and families living in the Shomron and other areas of Israel.
+          </p>
+        </div>
+
+        <div class="bg-parchment rounded-2xl p-6 sm:p-7 border border-amber-900/15 shadow-sm card-lift">
+          <div class="w-11 h-11 rounded-xl bg-amber-500/20 text-earth flex items-center justify-center text-xl mb-4">🛡️</div>
+          <h3 class="text-lg font-bold text-earth mb-2" data-i18n="mission2Title">Guidance &amp; Damage Accompaniment</h3>
+          <p class="text-earth/85 leading-relaxed" data-i18n="mission2Body">
+            Providing assistance, guidance, and legal/community accompaniment to community members and area residents whose home or property has suffered damage.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-parchmentDark rounded-2xl p-6 sm:p-8 border border-amber-900/15">
+        <h3 class="text-xl font-bold text-earth mb-2 flex items-center gap-2">
+          <span>☀️</span>
+          <span data-i18n="supportingTitle">Supporting Our Work:</span>
+        </h3>
+        <p class="text-earth/90 leading-relaxed text-base" data-i18n="supportingBody">
+          Contributions help fund practical community support, documentation and planning initiatives, and assistance for residents and homesteads facing property or home damage in alignment with our registered goals.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ways to Support Section -->
+  <section id="support" class="py-14 sm:py-20 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <div class="text-2xl mb-2">🌿</div>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-earth mb-3" data-i18n="supportHeading">
+          Ways to Support Givaot 825 Or HaOrot (R.A.) (Amuta No. 580848455)
+        </h2>
+        <p class="text-earth/85 text-sm sm:text-base mb-2" data-i18n="paypalNote">
+          • PayPal/Credit/Debit Cards: Links below (Note: standard PayPal processing or currency conversion fees may apply.)
+        </p>
+        <p class="text-earth/85 text-sm sm:text-base font-medium" data-i18n="fundsNote">
+          All funds received support our registered purposes for farmers, homesteads, and families in the Shomron and assisting residents whose homes or property have suffered damage.
+        </p>
+      </div>
+
+      <!-- Fixed Amount PayPal Links -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 mb-6">
+        <a href="https://www.paypal.com/ncp/payment/EWVV9VZ6JH43C" target="_blank" rel="noopener noreferrer" class="bg-white rounded-2xl p-5 border border-amber-900/15 shadow-sm card-lift flex flex-col justify-between">
+          <div>
+            <div class="text-xs uppercase tracking-wider font-semibold text-olive mb-1">PayPal / Card</div>
+            <div class="text-2xl font-extrabold text-earth mb-2">₪50.00</div>
+            <div class="text-xs text-earth/60 break-all font-mono">https://www.paypal.com/ncp/payment/EWVV9VZ6JH43C</div>
+          </div>
+          <div class="mt-4 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-olive hover:bg-oliveLight text-amber-50 font-semibold text-sm transition">
+            Give ₪50.00 →
+          </div>
+        </a>
+
+        <a href="https://www.paypal.com/ncp/payment/AA4Y7Y7VL9NJJ" target="_blank" rel="noopener noreferrer" class="bg-white rounded-2xl p-5 border border-amber-900/15 shadow-sm card-lift flex flex-col justify-between">
+          <div>
+            <div class="text-xs uppercase tracking-wider font-semibold text-olive mb-1">PayPal / Card</div>
+            <div class="text-2xl font-extrabold text-earth mb-2">₪100.00</div>
+            <div class="text-xs text-earth/60 break-all font-mono">https://www.paypal.com/ncp/payment/AA4Y7Y7VL9NJJ</div>
+          </div>
+          <div class="mt-4 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-olive hover:bg-oliveLight text-amber-50 font-semibold text-sm transition">
+            Give ₪100.00 →
+          </div>
+        </a>
+
+        <a href="https://www.paypal.com/ncp/payment/LWR3VFT42QYL6" target="_blank" rel="noopener noreferrer" class="bg-white rounded-2xl p-5 border border-amber-900/15 shadow-sm card-lift flex flex-col justify-between">
+          <div>
+            <div class="text-xs uppercase tracking-wider font-semibold text-olive mb-1">PayPal / Card</div>
+            <div class="text-2xl font-extrabold text-earth mb-2">₪150.00</div>
+            <div class="text-xs text-earth/60 break-all font-mono">https://www.paypal.com/ncp/payment/LWR3VFT42QYL6</div>
+          </div>
+          <div class="mt-4 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-olive hover:bg-oliveLight text-amber-50 font-semibold text-sm transition">
+            Give ₪150.00 →
+          </div>
+        </a>
+
+        <a href="https://www.paypal.com/ncp/payment/95F8D78ESPAYW" target="_blank" rel="noopener noreferrer" class="bg-white rounded-2xl p-5 border border-amber-900/15 shadow-sm card-lift flex flex-col justify-between">
+          <div>
+            <div class="text-xs uppercase tracking-wider font-semibold text-olive mb-1">PayPal / Card</div>
+            <div class="text-2xl font-extrabold text-earth mb-2">₪200.00</div>
+            <div class="text-xs text-earth/60 break-all font-mono">https://www.paypal.com/ncp/payment/95F8D78ESPAYW</div>
+          </div>
+          <div class="mt-4 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-olive hover:bg-oliveLight text-amber-50 font-semibold text-sm transition">
+            Give ₪200.00 →
+          </div>
+        </a>
+
+        <a href="https://www.paypal.com/ncp/payment/XFJY2PCTHCJYL" target="_blank" rel="noopener noreferrer" class="bg-white rounded-2xl p-5 border border-amber-900/15 shadow-sm card-lift flex flex-col justify-between">
+          <div>
+            <div class="text-xs uppercase tracking-wider font-semibold text-olive mb-1">PayPal / Card</div>
+            <div class="text-2xl font-extrabold text-earth mb-2">₪250.00</div>
+            <div class="text-xs text-earth/60 break-all font-mono">https://www.paypal.com/ncp/payment/XFJY2PCTHCJYL</div>
+          </div>
+          <div class="mt-4 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-olive hover:bg-oliveLight text-amber-50 font-semibold text-sm transition">
+            Give ₪250.00 →
+          </div>
+        </a>
+
+        <a href="https://www.paypal.com/ncp/payment/XAHMH9Z4YJLB2" target="_blank" rel="noopener noreferrer" class="bg-white rounded-2xl p-5 border border-amber-900/15 shadow-sm card-lift flex flex-col justify-between">
+          <div>
+            <div class="text-xs uppercase tracking-wider font-semibold text-olive mb-1">PayPal / Card</div>
+            <div class="text-2xl font-extrabold text-earth mb-2">₪300.00</div>
+            <div class="text-xs text-earth/60 break-all font-mono">https://www.paypal.com/ncp/payment/XAHMH9Z4YJLB2</div>
+          </div>
+          <div class="mt-4 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-olive hover:bg-oliveLight text-amber-50 font-semibold text-sm transition">
+            Give ₪300.00 →
+          </div>
+        </a>
+      </div>
+
+      <!-- ₪500 + Pay What You Want -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <a href="https://www.paypal.com/ncp/payment/GGKMJN62BK5MY" target="_blank" rel="noopener noreferrer" class="bg-white rounded-2xl p-6 border border-amber-900/15 shadow-sm card-lift flex flex-col justify-between">
+          <div>
+            <div class="text-xs uppercase tracking-wider font-semibold text-olive mb-1">PayPal / Card</div>
+            <div class="text-3xl font-extrabold text-earth mb-2">₪500.00</div>
+            <div class="text-xs text-earth/60 break-all font-mono">https://www.paypal.com/ncp/payment/GGKMJN62BK5MY</div>
+          </div>
+          <div class="mt-4 inline-flex items-center justify-center w-full py-3 px-4 rounded-xl bg-olive hover:bg-oliveLight text-amber-50 font-bold text-sm transition">
+            Give ₪500.00 →
+          </div>
+        </a>
+
+        <a href="https://www.paypal.com/ncp/payment/W3WMQKXM26ZRW" target="_blank" rel="noopener noreferrer" class="bg-amber-50 rounded-2xl p-6 border-2 border-gold shadow-sm card-lift flex flex-col justify-between">
+          <div>
+            <div class="text-xs uppercase tracking-wider font-semibold text-earth mb-1">Flexible Contribution</div>
+            <div class="text-3xl font-extrabold text-earth mb-2">Pay What You Want</div>
+            <div class="text-xs text-earth/70 break-all font-mono">https://www.paypal.com/ncp/payment/W3WMQKXM26ZRW</div>
+          </div>
+          <div class="mt-4 inline-flex items-center justify-center w-full py-3 px-4 rounded-xl bg-earth hover:bg-amber-950 text-amber-50 font-bold text-sm transition">
+            Choose Your Amount →
+          </div>
+        </a>
+      </div>
+      <!-- Rotating Did You Know Strip -->
+      <div class="mt-10 max-w-2xl mx-auto bg-white/90 border border-amber-900/15 rounded-2xl px-5 py-4 shadow-sm text-center" aria-live="polite">
+        <div class="inline-flex items-center px-3 py-0.5 rounded-full bg-amber-100 text-earth text-xs font-bold tracking-wide mb-2" data-i18n="dykBadge">
+          DID YOU KNOW?
+        </div>
+        <p id="dyk-text" class="min-h-[1.5rem] text-sm sm:text-base text-earth/90 font-medium leading-relaxed transition-opacity duration-200"></p>
+      </div>
+
+      <!-- Accepted Payment Marks Strip -->
+      <div class="mt-5 max-w-2xl mx-auto bg-earth text-amber-50 rounded-2xl px-5 py-4 border border-amber-300/25 flex flex-wrap items-center justify-center gap-5 shadow-sm">
+        <span class="text-xs uppercase tracking-wider text-amber-200/90 font-semibold" data-i18n="acceptedCards">Accepted via PayPal</span>
+        <div class="flex items-center gap-3">
+          <!-- Visa mark -->
+          <span class="inline-flex items-center justify-center px-2.5 py-1 rounded bg-white text-[#1A1F71] font-extrabold italic text-sm tracking-tight" aria-label="Visa">VISA</span>
+          <!-- Mastercard mark -->
+          <span class="inline-flex items-center justify-center px-2.5 py-1 rounded bg-white" aria-label="Mastercard">
+            <svg viewBox="0 0 48 30" class="h-5 w-auto" role="img" aria-label="Mastercard">
+              <circle cx="18" cy="15" r="10" fill="#EB001B" />
+              <circle cx="30" cy="15" r="10" fill="#F79E1B" />
+              <path d="M 24 6.6 A 10 10 0 0 1 24 23.4 A 10 10 0 0 1 24 6.6 Z" fill="#FF5F00" />
+            </svg>
+          </span>
+          <!-- Amex mark -->
+          <span class="inline-flex items-center justify-center px-2.5 py-1 rounded bg-[#2E77BC] text-white font-extrabold text-[11px] leading-none tracking-wider" aria-label="American Express">AMEX</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Official Contact & Registration Footer -->
+  <footer id="contact" class="mt-auto bg-earth text-amber-50 py-12 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-8 text-sm">
+      <div>
+        <div class="font-bold text-amber-300 text-base mb-2">Givaot 825 Or HaOrot (R.A.)</div>
+        <div class="font-hebrew text-lg mb-2" dir="rtl">גבעות 825 אור האורות (ע"ר)</div>
+        <p class="text-amber-100/85">Amuta No.: <strong class="text-white">580848455</strong></p>
+      </div>
+
+      <div>
+        <div class="font-bold text-amber-300 text-base mb-2">Address</div>
+        <p class="text-amber-100/90 leading-relaxed">
+          Givaot 825 Or HaOrot, Itamar Shomron 4483400 Israel<br />
+          <span class="font-hebrew" dir="rtl">גבעות 825 אור האורות, איתמר שומרון 4483400 ישראל</span>
+        </p>
+      </div>
+
+      <div>
+        <div class="font-bold text-amber-300 text-base mb-2">Contact</div>
+        <p class="text-amber-100/90 space-y-1">
+          <span class="block">Email: <a href="mailto:givaot825@gmail.com" class="underline hover:text-amber-300">givaot825@gmail.com</a></span>
+          <span class="block">Tel: <a href="tel:+972503415904" class="underline hover:text-amber-300">+972 50 341 5904</a></span>
+        </p>
+      </div>
+    </div>
+    <div class="max-w-5xl mx-auto mt-8 pt-6 border-t border-amber-100/15 text-center text-xs text-amber-200/80">
+      B"H — Givaot 825 Or HaOrot (R.A.) | Registered Amuta No. 580848455
+    </div>
+  </footer>
+
+  <script>
+    const translations = {
+      en: {
+        navMission: 'Our Mission',
+        navSupport: 'Ways to Support',
+        navContact: 'Contact',
+        donateCta: 'Support Now',
+        heroBadge: 'Joy, Security & Roots for Jewish Agriculture & Communities Across Israel',
+        heroTitle: 'Givaot 825 Or HaOrot (R.A.)',
+        heroSubtitle: 'Standing with joy, strength, and practical care for Jewish farmers, agricultural homesteads, and families in the Shomron and across Israel—helping protect security, restore damaged homes, and keep the light of the land shining bright.',
+        heroBtnSupport: 'Ways to Support',
+        heroBtnMission: 'Read Our Mission',
+        missionHeading: 'Our Mission (As Registered)',
+        missionSub: 'Registered Amuta No. 580848455 — Givaot 825 Or HaOrot (R.A.) | גבעות 825 אור האורות (ע"ר)',
+        mission1Title: 'Farmers, Homesteads & Families',
+        mission1Body: 'Supporting farmers, agricultural homesteads, and families living in the Shomron and other areas of Israel.',
+        mission2Title: 'Guidance & Damage Accompaniment',
+        mission2Body: 'Providing assistance, guidance, and legal/community accompaniment to community members and area residents whose home or property has suffered damage.',
+        supportingTitle: 'Supporting Our Work:',
+        supportingBody: 'Contributions help fund practical community support, documentation and planning initiatives, and assistance for residents and homesteads facing property or home damage in alignment with our registered goals.',
+        supportHeading: 'Ways to Support Givaot 825 Or HaOrot (R.A.) (Amuta No. 580848455)',
+        paypalNote: '• PayPal/Credit/Debit Cards: Links below (Note: standard PayPal processing or currency conversion fees may apply.)',
+        fundsNote: 'All funds received support our registered purposes for farmers, homesteads, and families in the Shomron and assisting residents whose homes or property have suffered damage.',
+        dykBadge: 'DID YOU KNOW?',
+        acceptedCards: 'Accepted via PayPal',
+        dykFacts: [
+          'Stage 1 (survey, committee opening fee, and initial planner retainer) is ~₪86,010 in our saved budget—no single lump sum is required upfront.',
+          'A first-time TABA moves stage by stage, so engineering studies are hired only as funds are raised.',
+          'An existing-conditions survey puts current plots, tracks, and structures on record before zoning advances.',
+          'Cards are processed through PayPal / Apple Pay; Visa and Mastercard are widely supported, while Amex availability can vary by account or checkout.'
+        ]
+      },
+      he: {
+        navMission: 'המטרות שלנו',
+        navSupport: 'דרכי תמיכה',
+        navContact: 'יצירת קשר',
+        donateCta: 'לתמיכה',
+        heroBadge: 'שמחה, ביטחון ושורשים לחקלאות היהודית ולקהילות בכל רחבי ישראל',
+        heroTitle: 'גבעות 825 אור האורות (ע"ר)',
+        heroSubtitle: 'מלווים בשמחה, בעוז ובסיוע מעשי חקלאים, חוות חקלאיות ומשפחות בשומרון ובכל רחבי ישראל — לחיזוק הביטחון, שיקום בתים ורכוש והארת הארץ.',
+        heroBtnSupport: 'לדרכי תמיכה',
+        heroBtnMission: 'קראו על המטרות',
+        missionHeading: 'המטרות שלנו (כפי שרשומות)',
+        missionSub: 'עמותה רשומה מס׳ 580848455 — Givaot 825 Or HaOrot (R.A.) | גבעות 825 אור האורות (ע"ר)',
+        mission1Title: 'חקלאים, חוות ומשפחות',
+        mission1Body: 'תמיכה בחקלאים, בחוות חקלאיות ובמשפחות המתגוררות בשומרון ובאזורים נוספים בישראל.',
+        mission2Title: 'ליווי, הדרכה וסיוע בנזקי רכוש',
+        mission2Body: 'מתן סיוע, הדרכה וליווי משפטי/קהילתי לחברי קהילה ולתושבים שביתם או רכושם נפגעו.',
+        supportingTitle: 'תמיכה בפעילות שלנו:',
+        supportingBody: 'התרומות מסייעות במימון תמיכה קהילתית מעשית, יוזמות תיעוד ותכנון, וסיוע לתושבים ולחוות המתמודדים עם נזקי רכוש או בית בהתאם למטרות העמותה הרשומות.',
+        supportHeading: 'דרכי תמיכה בגבעות 825 אור האורות (ע"ר) (מס׳ עמותה 580848455)',
+        paypalNote: '• PayPal / כרטיסי אשראי וחיוב: הקישורים מטה (לתשומת לבכם: עשויות לחול עמלות סליקה או המרת מטבע רגילות של PayPal).',
+        fundsNote: 'כל הכספים שיתקבלו מיועדים למטרותינו הרשומות למען חקלאים, חוות ומשפחות בשומרון ולסיוע לתושבים שבתיהם או רכושם נפגעו.',
+        dykBadge: 'הידעתם?',
+        acceptedCards: 'סליקה דרך PayPal',
+        dykFacts: [
+          'שלב 1 (מדידה, אגרת פתיחה וריטיינר ראשוני למתכנן) עומד על כ-₪86,010 בתקציב השמור שלנו — ללא צורך בגיוס חד-פעמי מראש.',
+          'תב״ע ראשונית מתקדמת שלב אחר שלב, כך שחוות דעת הנדסיות מוזמנות רק ככל שמתקבל מימון.',
+          'מפת מצב קיים מתעדת חלקות, דרכים ומבנים קיימים לפני קידום התכנון.',
+          'הסליקה מתבצעת דרך PayPal / Apple Pay; ויזה ומאסטרקארד נתמכים לרוב, ואילו זמינות אמריקן אקספרס עשויה להשתנות לפי חשבון או קופה.'
+        ]
+      }
+    };
+
+    let currentLang = 'en';
+    let dykIndex = 0;
+    let dykTimer = null;
+    let dykFadeTimer = null;
+
+    function renderDyk(lang, animate) {
+      currentLang = lang || currentLang;
+      const el = document.getElementById('dyk-text');
+      const dict = translations[currentLang] || translations.en;
+      const facts = dict.dykFacts || translations.en.dykFacts;
+      if (!el || !facts || !facts.length) return;
+      const nextText = facts[dykIndex % facts.length];
+      if (dykFadeTimer) clearTimeout(dykFadeTimer);
+      if (!animate) {
+        el.textContent = nextText;
+        el.style.opacity = '1';
+        return;
+      }
+      el.style.opacity = '0';
+      dykFadeTimer = setTimeout(() => {
+        el.textContent = nextText;
+        el.style.opacity = '1';
+      }, 180);
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang === 'he' ? 'he' : 'en';
+      const dict = translations[currentLang];
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+      const btnEn = document.getElementById('lang-en');
+      const btnHe = document.getElementById('lang-he');
+      if (currentLang === 'he') {
+        btnHe.className = 'px-2.5 py-0.5 rounded-full bg-amber-400 text-earth font-semibold text-xs';
+        btnEn.className = 'px-2.5 py-0.5 rounded-full bg-amber-900/60 text-amber-100 hover:bg-amber-800 font-semibold text-xs';
+      } else {
+        btnEn.className = 'px-2.5 py-0.5 rounded-full bg-amber-400 text-earth font-semibold text-xs';
+        btnHe.className = 'px-2.5 py-0.5 rounded-full bg-amber-900/60 text-amber-100 hover:bg-amber-800 font-semibold text-xs';
+      }
+      renderDyk(currentLang, false);
+    }
+
+    function startDykRotation() {
+      if (dykTimer) clearInterval(dykTimer);
+      setLanguage(currentLang);
+      dykTimer = setInterval(() => {
+        dykIndex = (dykIndex + 1) % translations.en.dykFacts.length;
+        renderDyk(currentLang, true);
+      }, 6000);
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', startDykRotation);
+    } else {
+      startDykRotation();
+    }
+  </script>
+</body>
+</html>
